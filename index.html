@@ -46,7 +46,7 @@ textarea{resize:vertical;min-height:54px}
 .empty{text-align:center;color:var(--mut);padding:40px 0}
 #more{height:1px}
 .msg{font-size:13px;color:var(--mut);margin-top:6px}
-.sticky{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;margin:0 0 10px;padding:10px;box-shadow:0 4px 14px rgba(0,0,0,.12)}
+.stk{position:-webkit-sticky;position:sticky;top:0;z-index:9;background:var(--bg);padding:8px 0 2px;box-shadow:0 6px 12px -8px rgba(0,0,0,.25)}.sticky{margin:0;padding:10px}
 @media(max-width:699px){.row.tools{grid-template-columns:1fr auto;gap:8px}.row.tools>div:first-child{grid-column:1/-1}.sticky label:not(.chk){position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.sticky input,.sticky select{padding:9px}}
 </style>
 </head>
@@ -59,6 +59,8 @@ textarea{resize:vertical;min-height:54px}
    <div><label for="note">Note per l’ordine</label><textarea id="note" placeholder="Consegna, indirizzo, richieste particolari…"></textarea></div>
   </div>
  </div>
+ </div>
+<div class="stk"><div class="wrap">
  <div class="panel sticky">
   <div class="row tools">
    <div><label for="q">Cerca per codice o descrizione</label><input id="q" type="search" placeholder="Es. chiodi, 00925, pittura…" autocomplete="off"></div>
@@ -66,6 +68,8 @@ textarea{resize:vertical;min-height:54px}
    <label class="chk"><input type="checkbox" id="onlysel"> Solo selezionati</label>
   </div>
  </div>
+</div></div>
+<div class="wrap">
  <div class="count" id="count"></div>
  <div class="grid" id="grid"></div>
  <div id="more"></div>
